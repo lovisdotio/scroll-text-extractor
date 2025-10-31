@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Text Extractor on Scroll",
+  "version": "1.0.0",
+  "description": "Scroll to capture text automatically. Works on all websites. Chrome only, tested on macOS.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
+

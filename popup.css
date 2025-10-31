@@ -1,0 +1,303 @@
+/* Auto Text Extractor - Popup Styles - Black Minimalist */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  width: 500px;
+  min-height: 600px;
+  background: #000;
+  color: #fff;
+  resize: both;
+  overflow: auto;
+}
+
+.container {
+  background: #0a0a0a;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 600px;
+  height: 100%;
+}
+
+/* Header */
+header {
+  background: #000;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 3px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #888;
+}
+
+/* Controls */
+.controls {
+  padding: 12px;
+  background: #0a0a0a;
+  border-bottom: 1px solid #222;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 38px;
+  height: 20px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #333;
+  transition: .2s;
+  border-radius: 20px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 3px;
+  background-color: #666;
+  transition: .2s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background: #1a1a1a;
+  border: 1px solid #00ff00;
+}
+
+input:checked + .slider:before {
+  transform: translateX(18px);
+  background-color: #00ff00;
+}
+
+.status-text {
+  font-weight: 500;
+  font-size: 11px;
+}
+
+.status-text.active {
+  color: #00ff00;
+}
+
+.status-text.inactive {
+  color: #888;
+}
+
+/* Stats */
+.stats {
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-around;
+  background: #0a0a0a;
+  border-bottom: 1px solid #222;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 9px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 3px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Text Area */
+.preview-container {
+  flex: 1;
+  padding: 12px;
+  background: #0a0a0a;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.preview-container h3 {
+  font-size: 10px;
+  color: #666;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.text-area {
+  flex: 1;
+  width: 100%;
+  background: #000;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 12px;
+  color: #ccc;
+  font-family: 'SF Mono', 'Courier New', monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  resize: none;
+  outline: none;
+  min-height: 300px;
+}
+
+.text-area:focus {
+  border-color: #00ff00;
+}
+
+.text-area::placeholder {
+  color: #555;
+  font-style: italic;
+}
+
+.text-area::-webkit-scrollbar {
+  width: 6px;
+}
+
+.text-area::-webkit-scrollbar-track {
+  background: #111;
+  border-radius: 3px;
+}
+
+.text-area::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+.text-area::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Actions */
+.actions {
+  padding: 12px;
+  display: flex;
+  gap: 6px;
+  background: #0a0a0a;
+  border-top: 1px solid #222;
+}
+
+.btn {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.btn:hover {
+  background: #222;
+  border-color: #444;
+}
+
+.btn:active {
+  background: #111;
+}
+
+.btn-primary {
+  border-color: #444;
+}
+
+.btn-primary:hover {
+  background: #222;
+  border-color: #555;
+}
+
+.btn-secondary {
+  border-color: #333;
+}
+
+.btn-danger {
+  border-color: #333;
+  color: #ff4444;
+}
+
+.btn-danger:hover {
+  background: #1a0000;
+  border-color: #ff4444;
+}
+
+
+/* Info */
+.info {
+  padding: 10px 12px;
+  background: #000;
+  border-top: 1px solid #222;
+}
+
+.tip {
+  font-size: 9px;
+  color: #666;
+  text-align: center;
+  line-height: 1.4;
+  margin-bottom: 5px;
+}
+
+.tip-small {
+  font-size: 8px;
+  color: #555;
+  text-align: center;
+  line-height: 1.3;
+  font-style: italic;
+}
+
+

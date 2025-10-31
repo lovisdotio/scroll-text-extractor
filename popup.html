@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Text Extractor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📜 Text Extractor</h1>
+      <p class="subtitle">Scroll to capture - Works everywhere</p>
+    </header>
+
+    <div class="controls">
+      <div class="toggle-container">
+        <label class="switch">
+          <input type="checkbox" id="toggleExtraction" checked>
+          <span class="slider"></span>
+        </label>
+        <span id="statusText" class="status-text active">Active</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-label">Text segments:</span>
+        <span id="textCount" class="stat-value">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Last update:</span>
+        <span id="lastUpdate" class="stat-value">Never</span>
+      </div>
+    </div>
+
+    <div class="preview-container">
+      <h3>Captured Text</h3>
+      <textarea id="textArea" class="text-area" placeholder="Scroll on the page to capture text..." readonly></textarea>
+    </div>
+
+    <div class="actions">
+      <button id="downloadBtn" class="btn btn-primary">
+        <span>📥</span> Download
+      </button>
+      <button id="copyBtn" class="btn btn-secondary">
+        <span>📋</span> Copy
+      </button>
+      <button id="clearBtn" class="btn btn-danger">
+        <span>🗑️</span> Clear
+      </button>
+    </div>
+
+    <div class="info">
+      <p class="tip">💡 Scroll slowly and wait 1-2 seconds. Text appears in visual order.</p>
+      <p class="tip-small">If nothing appears: Reload page (F5) and scroll again.</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
