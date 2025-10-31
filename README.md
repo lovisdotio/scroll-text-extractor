@@ -2,7 +2,7 @@
 
 A minimalist Chrome extension that captures text automatically as you scroll. No clicking, no complexity - **just scroll and it works**.
 
-![Demo](demo.gif)
+![Demo](appscroll.gif)
 *↑ Scroll any webpage, text is captured automatically in visual order*
 
 ## ✨ Features
